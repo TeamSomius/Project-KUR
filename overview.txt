@@ -11,4 +11,28 @@
 
 		- [Team Somius]
 
-- 
+- Characters -
+
+	= The Hero =
+
+		The main character of the game.
+
+- Gameplay -
+
+- Controls and Systems -
+
+	The default controls include the following; Arrows = Movement, Z = Shoot/Confirm, X = Bomb/Cancel, LShift = Slow Down
+	Although, the player will be able to switch to other control schemes as well. Some include:
+	WASD = Movement, LClick = Shoot/Confirm, RClick = Bomb/Cancel, Space = Slow Down
+
+	In the game settings, the player will be able to change several settings. The full list includes:
+	- Music and Sound Volume.
+	- Resolution ( Only into set dimensions. )
+	- Save Data Management
+	- V-Sync
+	- Fullscreen Mode
+	- FPS ( 30 or 60 )
+
+- Gameplay Modes -
+
+- Level Design -
