@@ -1,0 +1,14 @@
+- PROJECT KUR -
+	Made by [Team Somius]
+
+- Genre -
+
+	Bullet Hell, Shoot Em Up
+
+- Overview -
+
+	I originally got this idea while watching a video of VTuber Koseki Bijou playing Chapters 3/4/5 of Deltarune. A game with a mix of ZUN's Bullet-	dense, screen wide attacks, and Toby Fox's more condensed, but more theactric and concise themed attacks. Obviously, a game of this scale for a 	single developer is not going to be done anytime soon, so I will be making sure to take my time and work slowly on it. Any additional ideas that I 	get to add to this project will be added to this centralized document. The sections below will go over game structure, characters, themes, 	controls, and more.
+
+		- [Team Somius]
+
+- 
